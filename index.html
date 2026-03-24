@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Projetos | Gyovanna Blaustein</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            color: white;
+            min-height: 100vh;
+            background: #0f2027;
+            overflow-x: hidden;
+        }
+
+        .background {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top right, #2c5364, #203a43, #0f2027);
+            z-index: -1;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            color: #00c6ff;
+        }
+
+        .author { color: #00c6ff; font-weight: 600; margin-top: 5px; }
+
+        /* Centraliza os cards e as últimas caixas no meio */
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center; 
+            gap: 25px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px);
+            border-radius: 20px;
+            padding: 30px;
+            width: 300px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #00c6ff;
+            box-shadow: 0 10px 30px rgba(0, 198, 255, 0.2);
+        }
+
+        .icon { font-size: 40px; margin-bottom: 15px; color: #00c6ff; }
+
+        /* Faz abrir apenas a caixa que o mouse está em cima */
+        .card-info {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: all 0.5s ease;
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+
+        .card:hover .card-info {
+            max-height: 100px;
+            opacity: 1;
+            margin: 15px 0;
+        }
+
+        .card a {
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #00c6ff, #0072ff);
+            color: white;
+            font-weight: 600;
+            transition: 0.3s;
+            margin-top: auto;
+        }
+
+        .card a:hover { transform: scale(1.1); }
+
+        footer { text-align: center; padding: 40px; opacity: 0.5; }
+    </style>
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <header>
+        <h1>Meus Projetos</h1>
+        <p>Desenvolvimento Web | HTML, CSS, JS e PHP</p>
+        <p class="author">By Gyovanna Blaustein</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <div class="icon"><i class="fab fa-php"></i></div>
+            <h2>Pesquisa PHP</h2>
+            <p>Aula 07</p>
+            <div class="card-info">Estudo sobre variáveis, sintaxe e fundamentos do PHP.</div>
+            <a href="ATIVIDADE DE PESQUISA.pdf" target="_blank">Ver Projeto</a>
+        </div>
+
+        <div class="card">
+            <div class="icon"><i class="fas fa-server"></i></div>
+            <h2>Hospedagem 1</h2>
+            <p>InfinityFree</p>
+            <div class="card-info">Primeiro deploy de aplicação PHP em servidor real.</div>
+            <a href="https://gyblaustein.infinityfreeapp.com/crud/post.php?i=1" target="_blank">Ver Projeto</a>
+        </div>
+
+        <div class="card">
+            <div class="icon"><i class="fas fa-cloud"></i></div>
+            <h2>Hospedagem 2</h2>
+            <p>InfinityFree</p>
+            <div class="card-info">Gerenciamento de banco de dados e persistência online.</div>
+            <a href="https://gyblaustein.infinityfreeapp.com/avaliacao/post.php" target="_blank">Ver Projeto</a>
+        </div>
+
+        <div class="card">
+            <div class="icon"><i class="fab fa-github"></i></div>
+            <h2>Lista TO DO</h2>
+            <p>GitHub</p>
+            <div class="card-info">Lista de tarefas funcional utilizando LocalStorage.</div>
+            <a href="https://gyblaustein.github.io/Aula-Localstrorage/" target="_blank">Ver Projeto</a>
+        </div>
+
+        <div class="card">
+            <div class="icon"><i class="fas fa-globe"></i></div>
+            <h2>Requisições HTTP</h2>
+            <p>Aula 15</p>
+            <div class="card-info">Pesquisa sobre métodos GET/POST e protocolos de rede.</div>
+            <a href="https://canva.link/p7z3fjxjn5su2b1" target="_blank">Ver Projeto</a>
+        </div>
+    </main>
+
+    
+
+</body>
+</html>
